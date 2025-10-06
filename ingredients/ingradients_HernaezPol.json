@@ -1,0 +1,62 @@
+[{
+"núm_recepta": "1",
+    "nom" : "Pastís de iogurt",
+    "temps_preparacio" : "45 minuts",
+    "ingredients": [
+    {"ingredient": "llogurt de llimona", "quantitat": "1 gotet"},
+    {"ingredient": "oli de girasol", "quantitat": "1 mesura (gotet)"},
+    {"ingredient": "sucre", "quantitat": "2 mesures (gotet)"},
+    {"ingredient": "farina", "quantitat": "3 mesures (gotet)"},
+    {"ingredient": "ous", "quantitat": "3"},
+    {"ingredient": "levat en pols", "quantitat": "1 sobre (16g)"},
+    {"ingredient": "mantega", "quantitat": "la suficient per untar el motlle"}
+  ]
+},
+{
+"núm_recepta": "2",
+    "nom" : "Arròs gratinat amb carn picada",
+    "temps_preparacio" : "50 minuts",
+    "ingredients": [
+    {"ingredient": "arròs", "quantitat": "200 g"},
+    {"ingredient": "carn picada", "quantitat": "300 g"},
+    {"ingredient": "ceba", "quantitat": "1"},
+    {"ingredient": "tomàquet triturat", "quantitat": "200 g"},
+    {"ingredient": "formatge ratllat", "quantitat": "100 g"},
+    {"ingredient": "oli d'oliva", "quantitat": "2 cullerades"},
+    {"ingredient": "sal", "quantitat": "al gust"},
+    {"ingredient": "pebre", "quantitat": "al gust"}
+  ]
+},
+{
+"núm_recepta": "3",
+    "nom" : "Canelons farcits",
+    "temps_preparacio" : "60 minuts",
+    "ingredients": [
+    {"ingredient": "canelons", "quantitat": "12 unitats"},
+    {"ingredient": "carn picada", "quantitat": "250 g"},
+    {"ingredient": "beixamel", "quantitat": "200 ml"},
+    {"ingredient": "formatge ratllat", "quantitat": "100 g"},
+    {"ingredient": "tomàquet triturat", "quantitat": "200 g"},
+    {"ingredient": "ceba", "quantitat": "1"},
+    {"ingredient": "oli d'oliva", "quantitat": "2 cullerades"},
+    {"ingredient": "sal", "quantitat": "al gust"},
+    {"ingredient": "pebre", "quantitat": "al gust"}
+  ]
+},
+{
+"núm_recepta": "4",
+    "nom" : "Hamburguesa",
+    "temps_preparacio" : "25 minuts",
+    "ingredients": [
+    {"ingredient": "carn de vedella picada", "quantitat": "200 g"},
+    {"ingredient": "pa d'hamburguesa", "quantit 
+     at": "1"},
+    {"ingredient": "formatge", "quantitat": "1 llesca"},
+    {"ingredient": "enciam", "quantitat": "1 fulla"},
+    {"ingredient": "tomàquet", "quantitat": "2 rodanxes"},
+    {"ingredient": "ceba", "quantitat": "1 rodanxa"},
+    {"ingredient": "sal", "quantitat": "al gust"},
+    {"ingredient": "pebre", "quantitat": "al gust"}
+  ]
+}
+]

@@ -1,0 +1,25 @@
+
+{
+    "contenidors": {
+        "grans": {
+            "envasos": {
+                "granAmple": ["Aigua", "Llet", "Oli", "Vinagre", "Vinagre"],
+                "mitjaAmple": ["Aigua", "Llet", "Oli", "Vinagre", "Vinagre"],
+                "petit": ["Llexiu", "Amoníax", "Sabó", "Aiguarràs","Gasolina", "Alcohol"]
+            }
+        },
+        "mitjans": {
+            "envasos": {
+                "mitjaAmple": ["Aigua", "Llet", "Oli", "Vinagre", "Vinagre"],
+                "petit": ["Llexiu", "Amoníax", "Sabó", "Aiguarràs","Gasolina", "Alcohol"]
+            }
+        },
+        "verticals": {
+            "envasos": {
+                "granAlt": ["Aigua", "Llet", "Oli", "Vinagre", "Vinagre"],
+                "mitjaAlt": ["Llexiu", "Amoníax", "Sabó", "Aiguarràs","Gasolina", "Alcohol"],
+                "petit": ["Llexiu", "Amoníax", "Sabó", "Aiguarràs","Gasolina", "Alcohol"]
+            }
+        }
+    }
+}

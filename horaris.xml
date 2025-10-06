@@ -1,0 +1,143 @@
+<?xml version="1.0"?>
+
+<horaris>
+   <dia nom="Dilluns">
+      <assignatura>
+         <nom>IPO</nom>
+         <horari>15.00 - 16.00</horari>
+      </assignatura>
+      <assignatura>
+         <nom>Programació</nom>
+         <horari>16.00 - 17.00</horari>
+         <professor>Carles</professor>
+      </assignatura>
+      <assignatura>
+         <nom>Base de dades</nom>
+         <horari>17.00 - 18.00</horari>
+         <professor>Rubén</professor>
+      </assignatura>
+      <pati>
+         <horari>18.00 - 18.30</horari>
+      </pati>
+      <assignatura>
+         <nom>Sistemes informàtics</nom>
+         <horari>18.30 - 19.30</horari>
+         <professor>Blai</professor>
+      </assignatura>
+      <assignatura>
+         <nom>Llenguatges</nom>
+         <horari>19.30 - 20.30</horari>
+         <professor>Rubén i Jordi</professor>
+      </assignatura>
+      <assignatura>
+         <nom>Programació</nom>
+         <horari>20.30 - 21.15</horari>
+         <professor>Carles</professor>
+      </assignatura>
+   </dia>
+   <dia nom="Dimarts">
+      <assignatura>
+         <nom>Anglés</nom>
+         <horari>15.00 - 16.00</horari>
+         <professor>Laia</professor>
+      </assignatura>
+      <assignatura>
+         <nom>Programació</nom>
+         <horari>16.00 - 18.00</horari>
+         <professor>Carles</professor>
+      </assignatura>
+      <pati>
+         <horari>18.00 - 18.30</horari>
+      </pati>
+      <assignatura>
+         <nom>Base de dades</nom>
+         <horari>18.30 - 19.30</horari>
+         <professor>Rubén</professor>
+      </assignatura>
+      <assignatura>
+         <nom>Sistemes Informàtics</nom>
+         <horari>19.30 - 20.30</horari>
+         <professor>Blai</professor>
+      </assignatura>
+      <assignatura>
+         <nom>IPO</nom>
+         <horari>20.30 - 21.15</horari>
+         <professor>Lourdes</professor>
+      </assignatura>
+   </dia>
+   <dia nom="Dimecres">
+      <assignatura>
+         <nom>Base de dades</nom>
+         <horari>17.00 - 18.00</horari>
+         <professor>Rubén</professor>
+      </assignatura>
+      <assignatura>
+         <nom>Entorns</nom>
+         <horari>18.00 - 19.00</horari>
+         <professor>Cristian</professor>
+      </assignatura>
+      <pati>
+         <horari>19.00 - 19.30</horari>
+      </pati>
+      <assignatura>
+         <nom>Sostenibilitat</nom>
+         <horari>19.30 - 20.30</horari>
+         <professor>Isabel</professor>
+      </assignatura>
+      <assignatura>
+         <nom>IPO</nom>
+         <horari>20.30 - 21.15</horari>
+         <professor>Lourdes</professor>
+      </assignatura>
+   </dia>
+   <dia nom="Dijous">
+      <assignatura>
+         <nom>Programació</nom>
+         <horari>16.00 - 18.00</horari>
+         <professor>Carles</professor>
+      </assignatura>
+      <pati>
+         <horari>18.00 - 18.30</horari>
+      </pati>
+      <assignatura>
+         <nom>Digitalització</nom>
+         <horari>18.30 - 19.30</horari>
+         <professor>Carles</professor>
+      </assignatura>
+      <assignatura>
+         <nom>Entorns</nom>
+         <horari>19.30 - 20.30</horari>
+         <professor>Isabel</professor>
+      </assignatura>
+      <assignatura>
+         <nom>Sistemes Informàtics</nom>
+         <horari>20.30 - 21.15</horari>
+         <professor>Blai</professor>
+      </assignatura>
+   </dia>
+   <dia nom="Divendres">
+      <assignatura>
+         <nom>Base de dades</nom>
+         <horari>15.00 - 16.00</horari>
+         <professor>Rubén</professor>
+      </assignatura>
+      <assignatura>
+         <nom>Tutoria</nom>
+         <horari>16.00 - 17.00</horari>
+         <professor>Isabel</professor>
+      </assignatura>
+      <assignatura>
+         <nom>Anglés</nom>
+         <horari>17.00 - 18.00</horari>
+         <professor>Laia</professor>
+      </assignatura>
+      <pati>
+         <horari>18.00 - 18.30</horari>
+      </pati>
+      <assignatura>
+         <nom>Llenguatges</nom>
+         <horari>18.30 - 19.30</horari>
+         <professor>Rubén i Jordi</professor>
+      </assignatura>
+   </dia>
+</horaris>
